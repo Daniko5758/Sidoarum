@@ -1,0 +1,45 @@
+/.phpunit.cache
+/node_modules
+/public/build
+/public/hot
+/public/storage
+/storage/*.key
+/storage/app/lan-scanner/
+/storage/pail
+/vendor
+.env
+.env.*
+!.env.example
+.phpactor.json
+.phpunit.result.cache
+Homestead.json
+Homestead.yaml
+npm-debug.log
+yarn-error.log
+/auth.json
+/.fleet
+/.idea
+/.nova
+/.vscode
+/.zed
+
+# Data lokal: foto produk, backup database, sertifikat HTTPS, log
+/storage/app/*
+!/storage/app/.gitignore
+/storage/logs/*.log
+/storage/framework/vr-referensi.lock
+/debug.log
+
+# Model uji dan hasil pelatihan (model aktif di public/models/ ikut disimpan)
+/public/models-blackbox/
+/ml/.venv/
+/ml/data/
+/ml/output/
+**/node_modules/
+**/__pycache__/
+*.pyc
+
+# Berkas catatan alat bantu lokal
+/.claude/
+CLAUDE.md
+AGENTS.md

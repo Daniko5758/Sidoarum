@@ -1,0 +1,101 @@
+/* Halaman Model VR (PEMILIK): model aktif, tombol latih ulang, proses berjalan, riwayat model.
+   Memakai token dari app.css; terang dan gelap mengikuti variabel, tanpa warna mentah. */
+
+.model-top { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; margin-bottom: 18px; }
+.model-top > .model-card { width: 100%; max-width: none; margin: 0; }
+.model-card { margin-bottom: 18px; }
+.model-body { display: grid; gap: 14px; justify-items: start; padding: 20px 26px 24px; }
+.model-body > * { max-width: 100%; }
+
+/* Model aktif */
+.model-aktif-versi { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.model-versi { font-family: var(--font-mono); font-size: 22px; font-weight: 500; letter-spacing: -.02em; overflow-wrap: anywhere; }
+.model-stat { display: grid; grid-template-columns: repeat(auto-fit, minmax(130px, 1fr)); gap: 14px 22px; width: 100%; margin: 0; }
+.model-stat div { display: grid; gap: 3px; min-width: 0; }
+.model-stat dt { color: var(--text-muted); font-size: 12px; }
+.model-stat dd { margin: 0; font-family: var(--font-mono); font-size: 15px; font-weight: 500; overflow-wrap: anywhere; }
+.model-kosong { display: grid; gap: 4px; }
+.model-kosong strong { font-weight: 500; font-size: 16px; }
+.model-kosong small { color: var(--text-muted); font-size: 13px; }
+.model-detail-aktif { display: grid; grid-template-columns: minmax(0, 1fr); gap: 12px; width: 100%; }
+.model-detail-aktif[hidden] { display: none; }
+.model-detail-aktif .model-sku-tabel { min-width: 0; }
+
+/* Tombol latih ulang */
+[data-model-retrain] { min-height: 44px; }
+[data-model-retrain] svg.ph { width: 18px; height: 18px; flex: none; }
+[data-model-retrain]:disabled { cursor: not-allowed; }
+.model-alasan { margin: 0; padding: 10px 14px; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface-muted); color: var(--text-secondary); font-size: 13px; }
+
+/* Proses berjalan */
+.model-progress-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; width: 100%; }
+.model-progress-head strong { font-family: var(--font-display); font-size: 17px; font-weight: 500; }
+.model-persen { font-family: var(--font-mono); font-size: 13px; color: var(--text-secondary); }
+.model-meter { display: flex; width: 100%; height: 12px; overflow: hidden; border-radius: 99px; background: var(--surface-muted); box-shadow: inset 0 0 0 1px var(--border-subtle); }
+.model-meter u { display: block; height: 100%; min-width: 6px; border-radius: 99px; background: var(--chart-green); text-decoration: none; transition: width .5s var(--ease-out-expo, ease-out); }
+.model-log { width: 100%; max-height: 220px; margin: 0; padding: 12px 14px; overflow: auto; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface-muted); color: var(--text-secondary); font-family: var(--font-mono); font-size: 12px; line-height: 1.55; white-space: pre-wrap; overflow-wrap: anywhere; }
+.model-log.is-kecil { max-height: 160px; }
+
+/* Riwayat */
+.model-tabel td.num { white-space: nowrap; }
+.model-tgl { white-space: nowrap; }
+.model-tidak { color: var(--text-muted); }
+.model-aksi { display: flex; flex-wrap: wrap; gap: 6px; }
+.model-detail-list { display: grid; gap: 14px; padding: 20px 26px 24px; border-top: 1px solid var(--border-subtle); }
+.model-detail { display: grid; gap: 10px; min-width: 0; }
+.model-detail > header { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.model-detail > header strong { font-family: var(--font-mono); font-size: 15px; font-weight: 500; }
+.model-detail-judul { color: var(--text-muted); font-size: 13px; }
+.model-detail > header .model-aksi { margin-left: auto; }
+.model-banding { display: grid; gap: 10px; padding: 14px 16px; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface-muted); white-space: normal; }
+.model-banding-ket { margin: 0; color: var(--text-muted); font-size: 12px; }
+.model-banding-wrap { overflow-x: auto; }
+.model-banding-tabel { width: 100%; border-collapse: collapse; font-size: 13px; }
+.model-banding-tabel th, .model-banding-tabel td { height: auto; padding: 6px 10px 6px 0; border: 0; background: none; text-align: left; white-space: nowrap; }
+.model-banding-tabel thead th { color: var(--text-muted); font-family: var(--font-sans); font-size: 11px; font-weight: 500; letter-spacing: 0; text-transform: none; }
+.model-banding-tabel tbody th { color: var(--text-primary); font-size: 13px; font-weight: 500; letter-spacing: 0; text-transform: none; white-space: normal; }
+.model-banding-tabel td { font-family: var(--font-mono); }
+.model-banding-tabel td.is-baik { color: var(--success); }
+.model-banding-tabel td.is-buruk { color: var(--danger); }
+.model-peringatan { display: flex; align-items: flex-start; gap: 10px; margin: 0; padding: 10px 14px; border: 1px solid var(--danger); border-radius: var(--radius-md); background: var(--danger-soft); color: var(--danger); font-size: 13px; line-height: 1.45; }
+.model-peringatan svg.ph { width: 20px; height: 20px; flex: none; margin-top: 1px; }
+.model-peringatan strong { display: block; font-weight: 600; }
+
+@media (max-width: 640px) {
+    .model-body { padding: 16px 18px 20px; }
+    .model-detail-list { padding: 16px 18px 20px; }
+    .model-detail > header .model-aksi { margin-left: 0; }
+    .model-top { grid-template-columns: minmax(0, 1fr); }
+    .model-versi { font-size: 19px; }
+}
+
+/* Peringatan gerbang (kuning) */
+.model-peringatan.is-kuning { border-color: var(--warning-border); background: var(--warning-soft); color: var(--warning); }
+
+/* Per SKU */
+.model-sku { display: grid; gap: 8px; padding: 14px 16px; border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface-muted); }
+.model-sku h3 { margin: 0; font-family: var(--font-sans); font-size: 13px; font-weight: 600; }
+.model-kelas { font-family: var(--font-mono); font-size: 12px; }
+.model-sku-tabel tbody th { white-space: nowrap; }
+
+/* Matriks kebingungan (blok lipat) */
+.model-lipat { border: 1px solid var(--border); border-radius: var(--radius-md); background: var(--surface-muted); }
+.model-lipat > summary { padding: 12px 16px; cursor: pointer; font-size: 13px; font-weight: 600; }
+.model-lipat > summary:focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; border-radius: var(--radius-md); }
+.model-lipat[open] > summary { border-bottom: 1px solid var(--border-subtle); }
+.model-lipat > :not(summary) { margin: 12px 16px; }
+.model-lipat > .model-banding-wrap { margin-bottom: 16px; }
+.model-matriks { border-collapse: separate; border-spacing: 3px; font-family: var(--font-mono); font-size: 12px; }
+.model-matriks th, .model-matriks td { height: auto; min-width: 38px; padding: 6px 8px; border: 0; text-align: center; white-space: nowrap; }
+.model-matriks thead th { background: none; color: var(--text-muted); font-family: var(--font-mono); font-size: 10.5px; font-weight: 500; letter-spacing: 0; text-transform: none; vertical-align: bottom; }
+.model-matriks thead th span { display: inline-block; max-width: 70px; overflow: hidden; text-overflow: ellipsis; }
+.model-matriks tbody th { position: sticky; left: 0; z-index: 1; background: var(--surface-muted); color: var(--text-secondary); font-size: 11px; font-weight: 500; letter-spacing: 0; text-align: left; text-transform: none; }
+.model-matriks .model-matriks-sudut { text-align: left; }
+.model-matriks td { border-radius: 6px; background: var(--surface); color: var(--text-muted); }
+.model-matriks td.is-diag { background: var(--success-soft); color: var(--success); font-weight: 600; }
+.model-matriks td.is-salah { background: var(--warning-soft); color: var(--warning); font-weight: 600; box-shadow: inset 0 0 0 1px var(--warning-border); }
+.model-matriks td.is-kosong { opacity: .5; }
+
+/* Kolom grid tidak boleh melebar mengikuti isi (tabel bergulir di wadahnya sendiri) */
+.model-detail-list, .model-detail, .model-banding, .model-sku, .model-body { grid-template-columns: minmax(0, 1fr); }
+.model-detail > header { grid-template-columns: none; }

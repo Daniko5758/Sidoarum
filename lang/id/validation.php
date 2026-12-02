@@ -1,0 +1,75 @@
+<?php
+
+/*
+ * Pesan validasi bahasa Indonesia (Docs/PERBAIKAN.md Bagian B Tahap 2: semua notifikasi berbahasa Indonesia).
+ * Mencakup aturan yang dipakai controller di app/Http/Controllers. Aturan lain jatuh ke bahasa cadangan.
+ */
+
+return [
+    'accepted' => ':Attribute harus dicentang.',
+    'after_or_equal' => ':Attribute harus sama dengan atau setelah :date.',
+    'array' => ':Attribute harus berupa daftar.',
+    'boolean' => ':Attribute harus bernilai ya atau tidak.',
+    'date' => ':Attribute bukan tanggal yang valid.',
+    'decimal' => ':Attribute harus berupa angka dengan :decimal angka desimal.',
+    'exists' => ':Attribute yang dipilih tidak ditemukan.',
+    'file' => ':Attribute harus berupa berkas.',
+    'image' => ':Attribute harus berupa gambar.',
+    'in' => ':Attribute yang dipilih tidak valid.',
+    'integer' => ':Attribute harus berupa bilangan bulat.',
+    'max' => [
+        'array' => ':Attribute maksimal :max item.',
+        'file' => ':Attribute maksimal :max kilobyte.',
+        'numeric' => ':Attribute maksimal :max.',
+        'string' => ':Attribute maksimal :max karakter.',
+    ],
+    'mimes' => ':Attribute harus berkas bertipe :values.',
+    'min' => [
+        'array' => ':Attribute minimal :min item.',
+        'file' => ':Attribute minimal :min kilobyte.',
+        'numeric' => ':Attribute minimal :min.',
+        'string' => ':Attribute minimal :min karakter.',
+    ],
+    'numeric' => ':Attribute harus berupa angka.',
+    'required' => ':Attribute wajib diisi.',
+    'required_if' => ':Attribute wajib diisi bila :other bernilai :value.',
+    'required_with' => ':Attribute wajib diisi bila :values diisi.',
+    'regex' => 'Format :attribute tidak valid. Gunakan angka saja, 8 sampai 15 digit (boleh diawali +).',
+    'required_without' => ':Attribute wajib diisi bila :values kosong.',
+    'string' => ':Attribute harus berupa teks.',
+    'unique' => ':Attribute sudah dipakai.',
+
+    'custom' => [],
+
+    'attributes' => [
+        'nama_barang' => 'nama barang',
+        'kategori_barang' => 'kategori',
+        'jenis' => 'jenis',
+        'batas_minimum' => 'batas minimum',
+        'barcode' => 'barcode',
+        'harga_beli' => 'harga beli',
+        'harga_jual' => 'harga jual',
+        'margin' => 'margin',
+        'stok' => 'stok',
+        'harga_isi' => 'harga isi',
+        'harga_deposit' => 'harga deposit',
+        'stok_segel' => 'stok segel',
+        'stok_kosong' => 'stok kosong',
+        'nama_kategori' => 'nama kategori',
+        'id_barang' => 'barang',
+        'jumlah' => 'jumlah',
+        'kondisi_drs' => 'kondisi stok DRS',
+        'id_pelanggan' => 'pelanggan',
+        'nama_pelanggan' => 'nama pelanggan',
+        'no_hp' => 'nomor HP',
+        'kemasan_layak' => 'pernyataan kemasan layak',
+        'refund_items' => 'aset yang direfund',
+        'jumlah_bayar' => 'jumlah bayar',
+        'nama' => 'nama',
+        'username' => 'username',
+        'password' => 'password',
+        'role' => 'role',
+        'mulai' => 'tanggal mulai',
+        'sampai' => 'tanggal sampai',
+    ],
+];

@@ -1,0 +1,79 @@
+/*
+ * POS Sidoarum — Tailwind v4 @theme
+ * Sumber kebenaran: Docs/DESIGN.md bagian 3. Nilai di sini harus sama dengan variables.css.
+ * Menghasilkan utility seperti bg-background, bg-surface, text-primary, border-border,
+ * bg-success-soft, font-mono, rounded-lg, shadow-modal.
+ * Catatan: --radius-sm/md/lg/xl dan --font-sans menimpa nilai bawaan Tailwind,
+ * jadi utility rounded-* dan font-sans yang sudah dipakai ikut berubah.
+ */
+@theme {
+  /* Netral dan permukaan */
+  --color-background: #f6f3f1;
+  --color-surface: #fcfbfa;
+  --color-surface-muted: #eeeae7;
+  --color-surface-accent: #cfdaf5;
+  --color-border: #cecac8;
+  --color-border-subtle: #e2dedb;
+  --color-border-strong: #8f8b89;
+  --color-text-primary: #242424;
+  --color-text-secondary: #4e4d4d;
+  --color-text-muted: #6a6867;
+  --color-text-disabled: #a8a4a2;
+  --color-inverse: #242424;
+  --color-inverse-text: #f6f3f1;
+
+  /* Aksi utama */
+  --color-primary: #2b59d1;
+  --color-primary-hover: #2249b0;
+  --color-primary-soft: #e4eaf9;
+
+  /* Status */
+  --color-success: #1c7a50;
+  --color-success-soft: #e1f9ec;
+  --color-warning: #8a5d00;
+  --color-warning-soft: #f8efce;
+  --color-warning-border: #b58100;
+  --color-danger: #b8341a;
+  --color-danger-hover: #962914;
+  --color-danger-soft: #ffe6dd;
+
+  /* Aksen dekoratif */
+  --color-accent-mint: #a7fccd;
+  --color-accent-gold: #ecda98;
+  --color-accent-coral: #ff9473;
+  --color-accent-sky: #a0b5eb;
+
+  /* Font */
+  --font-sans: "Inter", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "IBM Plex Mono", Consolas, ui-monospace, monospace;
+  --font-display: "Geist", "Inter", "Segoe UI", system-ui, sans-serif;
+
+  /* Skala tipografi */
+  --text-caption: 12px;
+  --text-caption--line-height: 1.2;
+  --text-button: 12px;
+  --text-button--line-height: 1;
+  --text-body: 14px;
+  --text-body--line-height: 1.45;
+  --text-card-title: 16px;
+  --text-card-title--line-height: 1.35;
+  --text-section: 22px;
+  --text-section--line-height: 1.2;
+  --text-modal-title: 24px;
+  --text-modal-title--line-height: 1.2;
+  --text-kpi: 28px;
+  --text-kpi--line-height: 1.2;
+  --text-page-title: 36px;
+  --text-page-title--line-height: 1.15;
+
+  /* Radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Shadow */
+  --shadow-popover: 0 0 10px rgba(0, 0, 0, 0.10);
+  --shadow-modal: 0 18px 50px rgba(36, 36, 36, 0.14);
+}

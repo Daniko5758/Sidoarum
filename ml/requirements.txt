@@ -1,0 +1,11 @@
+# Versi persis (dari Spike A; build CPU). Venv: ml/.venv di drive D:.
+# Pasang torch/torchvision dari indeks CPU:
+#   pip install torch==2.15.0 torchvision==0.29.2 --index-url https://download.pytorch.org/whl/cpu
+torch==2.15.0
+torchvision==0.29.2
+onnx==1.23.2
+onnxruntime==1.31.1
+onnxscript
+numpy==2.5.4
+pillow==13.0.0
+scikit-learn==1.9.1

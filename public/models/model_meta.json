@@ -1,0 +1,27 @@
+{
+  "name": "product_classifier",
+  "architecture": "MobileNetV3-Small",
+  "version": "20261129-1135",
+  "input_width": 224,
+  "input_height": 224,
+  "crop_ratio": 0.7,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "stable_frames": 4,
+  "empty_frames": 3,
+  "confidence_threshold": 0.6,
+  "margin_min": 0.25,
+  "temperature": 0.95,
+  "knn_k": 3,
+  "knn_sim_min": 0.8,
+  "empty_class": "BUKAN_PRODUK",
+  "kalibrasi_sah": true
+}
